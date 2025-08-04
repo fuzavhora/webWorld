@@ -1,0 +1,17 @@
+[
+  {
+    "icon": "MdPlace",
+    "title": "Find us",
+    "details": "Pune, Maharashtra"
+  },
+  {
+    "icon": "MdEmail",
+    "title": "Email us",
+    "details": "support@example.com"
+  },
+  {
+    "icon": "MdCall",
+    "title": "Call us",
+    "details": "+91 98765 43210"
+  }
+]

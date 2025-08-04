@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "country": "United States",
+    "capital": "Washington, D.C.",
+    "population": 331000000,
+    "interestingFact": "The U.S. has the world’s largest economy and is known for Silicon Valley and Hollywood."
+  },
+  {
+    "id": 2,
+    "country": "China",
+    "capital": "Beijing",
+    "population": 1412000000,
+    "interestingFact": "China is home to the Great Wall, one of the Seven Wonders of the World."
+  },
+  {
+    "id": 3,
+    "country": "India",
+    "capital": "New Delhi",
+    "population": 1408000000,
+    "interestingFact": "India is the world's largest democracy and birthplace of yoga."
+  },
+  {
+    "id": 4,
+    "country": "United Kingdom",
+    "capital": "London",
+    "population": 68000000,
+    "interestingFact": "The UK is known for the British Royal Family and the English language's global influence."
+  },
+  {
+    "id": 5,
+    "country": "France",
+    "capital": "Paris",
+    "population": 67000000,
+    "interestingFact": "France is the most visited country in the world and home to the Eiffel Tower."
+  },
+  {
+    "id": 6,
+    "country": "Germany",
+    "capital": "Berlin",
+    "population": 83000000,
+    "interestingFact": "Germany is known for its engineering, Oktoberfest, and being Europe's largest economy."
+  },
+  {
+    "id": 7,
+    "country": "Japan",
+    "capital": "Tokyo",
+    "population": 125000000,
+    "interestingFact": "Japan has the world’s oldest monarchy and is a leader in robotics and technology."
+  },
+  {
+    "id": 8,
+    "country": "Russia",
+    "capital": "Moscow",
+    "population": 143000000,
+    "interestingFact": "Russia is the largest country in the world by land area."
+  },
+  {
+    "id": 9,
+    "country": "Brazil",
+    "capital": "Brasília",
+    "population": 213000000,
+    "interestingFact": "Brazil is home to the Amazon Rainforest and famous for its carnival and football culture."
+  },
+  {
+    "id": 10,
+    "country": "Canada",
+    "capital": "Ottawa",
+    "population": 38000000,
+    "interestingFact": "Canada has the longest coastline in the world and is known for its natural beauty and politeness."
+  }
+]
